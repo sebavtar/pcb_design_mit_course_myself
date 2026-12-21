@@ -1,0 +1,15 @@
+LTspice 26.2.1 for Windows
+Circuit: D:\Desktop\pcb_design_courses\mit_pcb_Design\pcb_design_mit_course_myself\week1\spice_commands.net
+Start Time: Mon Dec 21 22:44:24 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = modified trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+D:\Desktop\pcb_design_courses\mit_pcb_Design\pcb_design_mit_course_myself\week1\spice_commands.net
+
+Total elapsed time: 0.043 seconds.
