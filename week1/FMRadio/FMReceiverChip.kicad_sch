@@ -1,0 +1,52 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "589b23b0-ca9d-488c-8947-b56041900929")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "AUDIO_OUT_R"
+		(shape output)
+		(at 44.45 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "444014a7-7c99-4478-9cb8-5292c01ed2a4")
+	)
+	(hierarchical_label "AUDIO_OUT_L"
+		(shape output)
+		(at 44.45 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd6908f8-f3a2-4123-a000-ba6fa39e2e31")
+	)
+	(hierarchical_label "DIO"
+		(shape bidirectional)
+		(at 26.67 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6a9149f-2420-4390-8bf6-c031b8565bfa")
+	)
+	(hierarchical_label "ANT_IN"
+		(shape input)
+		(at 26.67 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5e0588d-cabb-446c-a0a7-56b7d85b16a6")
+	)
+)

@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "796a236e-3ed8-4a5b-b84d-aacb0ac685e4")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "RF_IN"
+		(shape input)
+		(at 31.75 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f489e72-7bd6-4469-b5c3-4df55791b9cf")
+	)
+	(hierarchical_label "RF_OUT"
+		(shape output)
+		(at 31.75 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c75699b7-9c4e-4aee-be93-5614fd44ec81")
+	)
+)

@@ -1,0 +1,831 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6b8016b3-5fcc-4bbc-8e0b-9607bedf5165")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 101.6 97.79) (xy 105.41 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c1cbe2e-e9ee-43f0-8bba-521b28935e06")
+	)
+	(wire
+		(pts
+			(xy 101.6 111.76) (xy 105.41 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23263668-1eb1-4993-93ba-a65441094354")
+	)
+	(wire
+		(pts
+			(xy 71.12 111.76) (xy 60.96 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "253e49bd-d854-4312-9255-46696ff30413")
+	)
+	(wire
+		(pts
+			(xy 76.2 58.42) (xy 82.55 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "530c3c5c-54dc-4c9e-8899-e5d994f8c972")
+	)
+	(wire
+		(pts
+			(xy 43.18 58.42) (xy 50.8 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f2085f5-61e0-41a2-9dc6-34b95213d139")
+	)
+	(wire
+		(pts
+			(xy 71.12 97.79) (xy 67.31 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63e99075-3b7e-49e1-89ca-db6e38ce68d1")
+	)
+	(wire
+		(pts
+			(xy 60.96 111.76) (xy 60.96 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "890ffe1c-be9f-44a5-a5d7-9cd56798e7d0")
+	)
+	(wire
+		(pts
+			(xy 138.43 58.42) (xy 143.51 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c83b27-3f89-450d-8fb3-5012b4891b3a")
+	)
+	(wire
+		(pts
+			(xy 67.31 97.79) (xy 67.31 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b53061e7-41d4-4612-a1a4-21adb172b419")
+	)
+	(wire
+		(pts
+			(xy 102.87 81.28) (xy 93.98 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b680394e-7134-474a-9e88-e01e37dbd11d")
+	)
+	(wire
+		(pts
+			(xy 93.98 81.28) (xy 93.98 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5936629-7a62-41ec-9cd3-85939ef2676c")
+	)
+	(wire
+		(pts
+			(xy 106.68 58.42) (xy 113.03 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e622108b-bad3-4f5d-965d-ca7d61ed40e9")
+	)
+	(sheet
+		(at 21.59 20.32)
+		(size 27.94 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "05f355bf-cc5a-477f-93e8-fb3a4c0a2b61")
+		(property "Sheetname" "Power"
+			(at 21.59 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 21.59 34.8746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 49.53)
+		(size 25.4 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "09d6c1f4-a325-4589-a8ef-f10bf9c45d14")
+		(property "Sheetname" "Display"
+			(at 143.51 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Display.kicad_sch"
+			(at 143.51 69.1646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DISP_IN" input
+			(at 143.51 58.42 180)
+			(uuid "72c4a25d-374d-4bc4-9b76-68ed88d92eae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 106.68)
+		(size 15.24 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a83148e-2776-4ad6-ac6e-8df0c0c6dd02")
+		(property "Sheetname" "Speaker"
+			(at 105.41 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Speaker.kicad_sch"
+			(at 105.41 117.4246 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUDIO_IN" input
+			(at 105.41 111.76 180)
+			(uuid "73679e99-1d72-40b3-878d-3a9589f9ae0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 92.71)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5c6a4bbb-584e-45dd-8981-a189dcd3d9f9")
+		(property "Sheetname" "AudioAmplifier"
+			(at 71.12 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AudioAmplifier.kicad_sch"
+			(at 71.12 103.4546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUDIO_IN" input
+			(at 71.12 97.79 180)
+			(uuid "d8256fcf-0928-45d7-9a5c-6fa97980661b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUDIO_OUT" output
+			(at 101.6 97.79 0)
+			(uuid "50ee3513-db4b-4071-8676-a5c439c4f309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 76.2)
+		(size 19.05 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "682198d0-fd49-46fd-8d93-b7f07d261274")
+		(property "Sheetname" "Interfaces"
+			(at 102.87 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Interfaces.kicad_sch"
+			(at 102.87 88.2146 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "INT_OUT" output
+			(at 102.87 81.28 180)
+			(uuid "2cd952f1-a8f7-4df5-bdd9-dfed83d5bd49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 49.53)
+		(size 25.4 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8b8f67c6-83bf-4ce2-8f6c-4792e6030919")
+		(property "Sheetname" "FMReceiverChip"
+			(at 50.8 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FMReceiverChip.kicad_sch"
+			(at 50.8 69.1646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ANT_IN" input
+			(at 50.8 58.42 180)
+			(uuid "66386b52-80bb-4e87-949a-a0636b4481ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIO" bidirectional
+			(at 76.2 58.42 0)
+			(uuid "5b0bb52e-4b51-4ead-9b52-3f83dc69e758")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUDIO_OUT_L" output
+			(at 60.96 68.58 270)
+			(uuid "4a50b7b7-40f8-4985-a06b-a0bf82807549")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUDIO_OUT_R" output
+			(at 67.31 68.58 270)
+			(uuid "4d830ae5-a7dc-4076-adb0-561ff2f6afb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 106.68)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ba99e8c7-70b4-4859-8bbc-d0b3e360db36")
+		(property "Sheetname" "AudioAmplifier"
+			(at 71.12 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AudioAmplifier.kicad_sch"
+			(at 71.12 117.4246 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUDIO_IN" input
+			(at 71.12 111.76 180)
+			(uuid "7ba844a2-e42d-4490-b7e3-3237e16d5279")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUDIO_OUT" output
+			(at 101.6 111.76 0)
+			(uuid "b8c3d2ae-651d-42e9-b393-7ef986fe6643")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 49.53)
+		(size 20.32 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bb1eab10-28b1-4694-a879-142530c8d231")
+		(property "Sheetname" "Antenna"
+			(at 22.86 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Antenna.kicad_sch"
+			(at 22.86 69.1646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ANT_OUT" input
+			(at 43.18 58.42 0)
+			(uuid "660b5077-5f57-4471-8829-e2fb7a825699")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 92.71)
+		(size 15.24 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bb640a7c-8d89-4527-a951-36d7c67d563d")
+		(property "Sheetname" "Speaker"
+			(at 105.41 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Speaker.kicad_sch"
+			(at 105.41 103.4546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUDIO_IN" input
+			(at 105.41 97.79 180)
+			(uuid "cf4c51d9-4b5f-4dd3-9026-e383b9005998")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 82.55 49.53)
+		(size 24.13 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c443fd48-a808-4b9e-8616-80926b95e579")
+		(property "Sheetname" "Microcontroller"
+			(at 82.55 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Microcontroller.kicad_sch"
+			(at 82.55 69.1646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIO" input
+			(at 82.55 58.42 180)
+			(uuid "610411d5-2ea9-49f6-aa45-21e6e644ed1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT_IN" input
+			(at 93.98 68.58 270)
+			(uuid "f5095150-0c5c-44ec-a041-83c47e3d7792")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_OUT" output
+			(at 106.68 58.42 0)
+			(uuid "62ad4007-f0ff-4976-949a-7faa0f2ec6ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 49.53)
+		(size 25.4 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e7b7a936-53b3-4d15-ac8a-0280b48857da")
+		(property "Sheetname" "DisplayDriver"
+			(at 113.03 48.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DisplayDriver.kicad_sch"
+			(at 113.03 69.1646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DRI_IN" input
+			(at 113.03 58.42 180)
+			(uuid "da5455fb-52de-47dd-997a-6be7af6fcb09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRI_OUT" output
+			(at 138.43 58.42 0)
+			(uuid "52bc888f-ce75-4d76-b239-8fd795e297f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FMRadio"
+				(path "/6b8016b3-5fcc-4bbc-8e0b-9607bedf5165"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

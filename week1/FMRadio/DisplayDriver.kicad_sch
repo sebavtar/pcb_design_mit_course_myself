@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0585e64a-3d0c-4650-b9f9-8a778ca11792")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "DRI_IN"
+		(shape input)
+		(at 38.1 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4ef734fd-6f7e-44c5-9dae-2a20e1ff5a0c")
+	)
+	(hierarchical_label "DRI_OUT"
+		(shape output)
+		(at 38.1 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70366af9-d3e6-43ca-a03b-546d8b837c00")
+	)
+)

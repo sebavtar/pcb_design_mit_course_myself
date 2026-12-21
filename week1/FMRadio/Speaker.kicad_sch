@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d808c231-6af5-4a57-8d98-0ab7a6ad19e2")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "AUDIO_IN"
+		(shape input)
+		(at 35.56 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "821d8168-ddc4-48dd-8814-9535f066c602")
+	)
+)
